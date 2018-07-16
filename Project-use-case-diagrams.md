@@ -1,1 +1,0 @@
-![](https://confluence.iquestgroup.com/download/attachments/77317022/RBT_UseCases%20%281%29.png?version=1&modificationDate=1496846093113&api=v2)
